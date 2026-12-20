@@ -1,31 +1,49 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/imgios/minimalist/master/.github/minimalist-512.png" width="64">
-  <h3 align="center"><code>minimalist</code></h3>
-</p>
+# Francesco Corcione — Portfolio
 
-<p align="center">Clean HTML portfolio template, responsive, open-source, and ready to use!</p>
+Personal portfolio of Francesco Corcione, Junior Software Engineer and M.Sc. graduate in Computer Science (Software Engineering track) from the University of Salerno.
 
-<p align="center">
-  <a href="https://imgios.github.io/minimalist/" target="_blank"><img alt="minimalist Demo" src="https://img.shields.io/badge/Demo-343a40?style=flat-square"></a><a href="https://getbootstrap.com/" target="_blank"><img alt="Get Bootstrap" src="https://img.shields.io/badge/Built%20with%20Bootstrap-f8f9fa?style=flat-square"></a><a href="https://github.com/imgios/minimalist/fork" target="_blank"><img alt="Fork minimalist" src="https://img.shields.io/badge/Create%20your%20own%20portfolio%20on%20GitHub-343a40?style=flat-square"></a>
-</p>
+**Live site:** https://fra-02.github.io/
 
-## Contributors
+The portfolio presents professional experience, selected projects, research, technical skills, education and contact information in Italian and English.
 
-<a href="https://github.com/imgios/minimalist/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=imgios/minimalist" />
-</a>
+## Local development
 
-## Contributing
-If you want to make it with different colors, add new features, fix any bug, or just contributing, **you're welcome**!
-1. Start by forking the repository.
-2. Create your own branch from `develop`: 
-    - `feature/featureName`
-    - `bug/bugName`
-3. Do the magic and write good commits message!
-4. Create a Pull Request.
+No build step, dependencies or framework are required.
 
-Please, read [CONTRIBUTING.md](CONTRIBUTING.md) to know more about it.
+Open `index.html` in a browser, or serve the project locally:
 
-## License
+```sh
+python -m http.server 8000
+```
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
+Then open http://localhost:8000.
+
+## Structure
+
+```
+index.html
+assets/
+  css/style.css
+  js/main.js
+  images/profile.png
+  images/favicon.ico
+  docs/cv-francesco-corcione.pdf
+robots.txt
+sitemap.xml
+```
+
+The current implementation uses semantic HTML, responsive CSS, and vanilla JavaScript for language and theme preferences. GitHub Pages serves the static files directly from the repository.
+
+## Updating the site
+
+- Update project and profile text in `index.html`, keeping the Italian text and `data-en` translations in sync.
+- Maintain styling and layout in `assets/css/style.css`.
+- Keep the CV filename unchanged when replacing it.
+- Publish thesis repository links only once the repositories are public and ready to share.
+- Original photographs and editing previews are intentionally excluded from version control.
+
+## Credits and license
+
+This portfolio was originally based on [minimalist](https://github.com/imgios/minimalist), by Giosuè Sulipano, and has since been redesigned. See [LICENSE](LICENSE) for the original MIT attribution.
+
+Portfolio content, personal photography and CV belong to Francesco Corcione.

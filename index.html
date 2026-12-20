@@ -1,909 +1,591 @@
 <!DOCTYPE html>
-<html lang="it">
-
-<head>
-  <meta charset="utf-8">
-  <title>Francesco Corcione - Portfolio</title>
-
-  <!-- SEO -->
-  <meta name="description"
-    content="Portfolio di Francesco Corcione — Junior Developer e Laureando Magistrale in Software Engineering. Esperto in AI, RAG systems, LLM integration e sviluppo full-stack.">
-  <meta name="keywords" content="Francesco Corcione, Junior Developer, Software Engineering, RAG, LLM, AI, portfolio">
-  <meta name="author" content="Francesco Corcione">
-
-  <!-- Open Graph (anteprima su LinkedIn, WhatsApp, ecc.) -->
-  <meta property="og:title" content="Francesco Corcione — Junior Developer Portfolio">
-  <meta property="og:description"
-    content="Laureando Magistrale in Software Engineering @ UniSa. Appassionato di AI, LLM integration e full-stack development.">
-  <meta property="og:image" content="https://fra-02.github.io/assets/images/profile_light.jpeg">
-  <meta property="og:url" content="https://fra-02.github.io">
-  <meta property="og:type" content="website">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Francesco Corcione — Junior Developer Portfolio">
-  <meta name="twitter:description" content="Laureando Magistrale in Software Engineering @ UniSa.">
-  <meta name="twitter:image" content="https://fra-02.github.io/assets/images/profile_light.jpeg">
-
-  <!-- Mobile-friendly -->
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <!-- Bootstrap CSS -->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
-    integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
-
-  <!-- Minimalist CSS -->
-  <link rel="stylesheet" href="assets/css/minimalist.css?v=1.1">
-
-  <!-- FontAwesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
-    integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog=="
-    crossorigin="anonymous" />
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="assets/images/favicon.ico">
-
-</head>
-
-<body>
-
-
-  <!-- User info -->
-  <header>
-    <div class="container">
-      <div class="row justify-content-lg-center">
-        <div class="col-lg-3 text-center pb-3">
-          <img src="assets/images/profile_light.jpeg" class="user-image rounded-circle shadow-sm"
-            alt="Francesco Corcione" style="width: 160px; height: 160px; object-fit: cover;">
-        </div>
-        <div class="col-lg-8">
-          <div class="d-flex justify-content-end align-items-center mb-2" style="gap: 15px;">
-            <div class="lang-switch-wrapper mr-2">
-              <span class="lang-switch-option" data-lang="it">IT</span>
-              <span class="text-muted mx-1" style="cursor: default;">/</span>
-              <span class="lang-switch-option" data-lang="en">EN</span>
-            </div>
-            <div class="theme-switch-wrapper" style="position:static;">
-              <label class="theme-switch" for="checkbox">
-                <input type="checkbox" id="checkbox" />
-                <div class="slider round"></div>
-              </label>
-              <span class="theme-label ml-2">Light Mode</span>
-            </div>
+<html lang="it" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Francesco Corcione — Junior Software Engineer</title>
+    <meta name="description" content="Francesco Corcione, Junior Software Engineer laureato magistrale in Informatica. Sviluppo web e mobile, software quality, testing, AI e automazione.">
+    <meta name="author" content="Francesco Corcione">
+    <meta name="theme-color" content="#f8f7f5">
+    <link rel="canonical" href="https://fra-02.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Francesco Corcione — Junior Software Engineer">
+    <meta property="og:description" content="Portfolio di Francesco Corcione: esperienza, progetti software e ricerca.">
+    <meta property="og:url" content="https://fra-02.github.io/">
+    <meta property="og:image" content="https://fra-02.github.io/assets/images/profile.png">
+    <meta property="og:image:alt" content="Ritratto di Francesco Corcione">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Francesco Corcione — Junior Software Engineer">
+    <meta name="twitter:description" content="Portfolio di Francesco Corcione: esperienza, progetti software e ricerca.">
+    <meta name="twitter:image" content="https://fra-02.github.io/assets/images/profile.png">
+    <link rel="icon" href="assets/images/favicon.ico" sizes="any">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">
+      <span data-en="Skip to content">Salta al contenuto</span>
+    </a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#home" aria-label="Francesco Corcione, home">
+          <span class="monogram" aria-hidden="true">FC</span>
+          <span class="wordmark-name">Francesco Corcione</span>
+        </a>
+        <nav class="navigation" aria-label="Navigazione principale" data-en-label="Main navigation">
+          <a href="#experience">
+            <span data-en="Experience">Esperienza</span>
+          </a>
+          <a href="#projects">
+            <span data-en="Projects">Progetti</span>
+          </a>
+          <a href="#skills">
+            <span data-en="Skills">Competenze</span>
+          </a>
+          <a href="#education">
+            <span data-en="Education">Formazione</span>
+          </a>
+          <a href="#contact">
+            <span data-en="Contact">Contatti</span>
+          </a>
+        </nav>
+        <div class="controls">
+          <div class="language-switch" role="group" aria-label="Lingua" data-en-label="Language">
+            <button type="button" class="language-button" data-language="it" aria-pressed="true" lang="it">IT</button>
+            <button type="button" class="language-button" data-language="en" aria-pressed="false" lang="en">EN</button>
           </div>
-          <h2>Francesco Corcione</h2>
-          <h5 class="text-muted"><i class="fas fa-laptop-code"></i>
-            <span class="lang-it">Junior Developer / Laureando Magistrale in Software Engineering</span>
-            <span class="lang-en">Junior Developer / M.Sc. Student in Software Engineering</span>
-          </h5>
-          <p class="text-muted mb-3"><i class="fas fa-map-marker-alt"></i>
-            <span class="lang-it">Ottaviano (NA), Italia</span>
-            <span class="lang-en">Ottaviano (NA), Italy</span>
+          <button type="button" id="theme-toggle" class="theme-button" aria-label="Attiva tema scuro" title="Attiva tema scuro">
+            <span aria-hidden="true" class="theme-icon">☾</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero container" id="home" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span data-en="Junior Software Engineer">Junior Software Engineer</span>
           </p>
-          <p class="text-justify">
-            <span class="lang-it">
-              Sono Francesco Corcione, laureando magistrale in Software Engineering all'Università degli Studi di Salerno.
-              Mi appassiona
-              il mondo dello sviluppo software e cerco sempre di stare al passo con un settore che cambia ogni giorno.
-              Sono particolarmente
-              attratto dal mondo dell'intelligenza artificiale e da tutto ciò che sta ridisegnando il modo in cui
-              costruiamo e pensiamo il
-              software. Il mio obiettivo è crescere fino a poter contribuire attivamente al progresso tecnologico, un
-              pezzo alla volta.<br><br>
-              Fuori dal codice sono una persona curiosa con molti interessi: dai videogiochi ai viaggi, dalla cultura alla
-              natura, fino
-              alla tranquillità della pesca. Sono sempre aperto a nuove opportunità e collaborazioni. Sentiti libero di
-              contattarmi
-            </span>
-            <span class="lang-en">
-              I'm Francesco Corcione, a Master's student in Software Engineering at the University of Salerno.
-              I am passionate about the software development world and always strive to keep pace with an industry that
-              changes every day. I am particularly drawn to artificial intelligence and everything reshaping how we
-              build and conceive software. My goal is to grow to actively contribute to technological progress,
-              one piece at a time.<br><br>
-              Outside of coding, I am a curious person with many interests: from video games to traveling, from culture to
-              nature, and the tranquility of fishing. I am always open to new opportunities and collaborations. Feel free
-              to contact me
-            </span>
+          <h1 id="hero-heading">Francesco<br>Corcione<span class="accent">.</span>
+          </h1>
+          <p class="hero-lede">
+            <span data-en="M.Sc. in Computer Science, Software Engineering track.">Laureato magistrale in Informatica, curriculum Software Engineering.</span>
           </p>
-          <ul class="list-inline text-lg-right social-icons mt-3">
-            <li class="list-inline-item"><a href="https://github.com/fra-02" target="_blank" title="GitHub"><i
-                  class="fab fa-github"></i></a></li>
-            <!-- inserire URL LinkedIn -->
-            <li class="list-inline-item"><a href="https://www.linkedin.com/in/francesco-corcione/" target="_blank"
-                title="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
-            <li class="list-inline-item"><a href="mailto:fcorcione02gmail.com" target="_blank" title="Email"><i
-                  class="fas fa-at"></i></a></li>
-            <li class="list-inline-item ml-3">
-              <a href="assets/docs/CV_Francesco_Corcione.pdf" target="_blank"
-                class="btn btn-outline-primary btn-sm rounded-pill font-weight-bold lang-it"
-                style="padding: 6px 16px; border-width: 2px;">
-                <i class="fas fa-file-pdf"></i> Scarica CV
-              </a>
-              <a href="assets/docs/CV_Francesco_Corcione.pdf" target="_blank"
-                class="btn btn-outline-primary btn-sm rounded-pill font-weight-bold lang-en"
-                style="padding: 6px 16px; border-width: 2px;">
-                <i class="fas fa-file-pdf"></i> Download CV
-              </a>
+          <p class="hero-description">
+            <span data-en="I develop web and mobile applications, with a focus on software quality, testing and automation. I am interested in how artificial intelligence can improve software development processes.">Sviluppo applicazioni web e mobile, con attenzione alla qualità del software, al testing e all’automazione. Mi interessa come l’intelligenza artificiale può migliorare i processi di sviluppo.</span>
+          </p>
+          <p class="location">
+            <span data-en="Ottaviano, Naples · Italy">Ottaviano, Napoli · Italia</span>
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#projects">
+              <span data-en="Explore projects">Esplora i progetti</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+            <a class="button secondary" href="assets/docs/cv-francesco-corcione.pdf" download id="cv-link">
+              <span data-en="Download CV">Scarica CV</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="social-links">
+            <a class="text-link" href="https://github.com/fra-02" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link" href="https://www.linkedin.com/in/francesco-corcione/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link" href="mailto:fcorcione02@gmail.com">Email <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+        <figure class="hero-portrait">
+          <img src="assets/images/profile.png" alt="Francesco Corcione in abito con corona d’alloro" data-en-label="Francesco Corcione in a suit with a graduation laurel wreath" width="520" height="520" fetchpriority="high">
+          <figcaption>
+            <span data-en="University of Salerno · Master’s degree, 2026">Università degli Studi di Salerno · Laurea magistrale, 2026</span>
+          </figcaption>
+        </figure>
+      </section>
+      <section class="section container" id="experience">
+        <div class="section-head">
+          <h2>
+            <span data-en="Professional experience">Esperienza professionale</span>
+          </h2>
+        </div>
+        <article class="experience-card">
+          <div class="experience-heading">
+            <div>
+              <p class="eyebrow">Fourclicks S.r.l.</p>
+              <h3>Software Development Intern</h3>
+            </div>
+            <p class="date">
+              <span data-en="Feb – Jul 2026">Feb – Lug 2026</span>
+            </p>
+          </div>
+          <ul class="experience-list">
+            <li>
+              <span data-en="Developed enterprise web applications with Angular and integrated Spring Boot backends.">Sviluppo di applicazioni web aziendali con Angular e integrazione con backend Spring Boot.</span>
+            </li>
+            <li>
+              <span data-en="Developed a cross-platform Ionic mobile app for iOS and Android, with 3D and augmented reality features using Google Viewer and Apple Quick Look.">Sviluppo di un’applicazione mobile multipiattaforma con Ionic per iOS e Android, con visualizzazione 3D e realtà aumentata tramite Google Viewer e Apple Quick Look.</span>
+            </li>
+            <li>
+              <span data-en="Designed automated workflows using n8n and OpenAI APIs to generate images from production designs.">Progettazione di workflow automatizzati con n8n e OpenAI API per la generazione di immagini a partire da design di produzione.</span>
             </li>
           </ul>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- Content -->
-  <section>
-    <!-- ./content-switch -->
-    <div class="d-flex justify-content-center mb-4 pt-4">
-      <div class="list-group list-group-horizontal-md" id="content-tabs" role="tablist">
-        <a class="list-group-item small text-uppercase active font-weight-bold" id="list-aboutme-list"
-          data-toggle="list" href="#aboutme" role="tab"><i class="fas fa-user"></i> About Me</a>
-        <a class="list-group-item small text-uppercase font-weight-bold" id="list-education-list" data-toggle="list"
-          href="#education" role="tab"><i class="fas fa-graduation-cap"></i> Education</a>
-        <a class="list-group-item small text-uppercase font-weight-bold" id="list-projects-list" data-toggle="list"
-          href="#projects" role="tab"><i class="fas fa-code"></i> Projects</a>
-        <a class="list-group-item small text-uppercase font-weight-bold" id="list-skills-list" data-toggle="list"
-          href="#skills" role="tab"><i class="fas fa-laptop-code"></i> Skills &amp; Languages</a>
-        <a class="list-group-item small text-uppercase font-weight-bold" id="list-experience-list" data-toggle="list"
-          href="#experience" role="tab"><i class="fas fa-briefcase"></i> Experience</a>
-      </div>
-    </div>
-    <!-- ./content-switch -->
-    <!-- ./content-body -->
-    <div class="container tab-content">
-      <!-- ./aboutme-panel-->
-      <div class="tab-pane fade show active" id="aboutme" role="tabpanel">
-        <div class="row justify-content-lg-center">
-          <div class="col-lg-10">
-            <div class="card border-0 shadow-sm" style="border-radius: 12px; background-color: #f8f9fa;">
-              <div class="card-body px-5 py-5 text-center"
-                style="font-size: 1rem; line-height: 1.9; color: #495057; font-family: 'Raleway', sans-serif;">
-
-                <div>
-                  <!-- Personal Info -->
-                  <div class="d-flex align-items-center mb-4">
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                    <h5 class="px-3 mb-0" style="font-weight: 600; letter-spacing: 0.08em; color: #343a40;">Personal
-                      info</h5>
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                  </div>
-                  <div class="mb-5">
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:140px; display:inline-block; text-align:right; margin-right:12px;">Name</span>
-                      Francesco Corcione</p>
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:140px; display:inline-block; text-align:right; margin-right:12px;">Birthday</span>
-                      <span class="lang-it">7 Luglio 2002</span>
-                      <span class="lang-en">July 7, 2002</span>
-                    </p>
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:140px; display:inline-block; text-align:right; margin-right:12px;">Place of
-                        birth</span>
-                      <span class="lang-it">Pompei (NA), Italia</span>
-                      <span class="lang-en">Pompeii (NA), Italy</span>
-                    </p>
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:140px; display:inline-block; text-align:right; margin-right:12px;">Nationality</span>
-                      <span class="lang-it">Italiana</span>
-                      <span class="lang-en">Italian</span>
-                    </p>
-                  </div>
-
-                  <!-- Contact info -->
-                  <div class="d-flex align-items-center mb-4">
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                    <h5 class="px-3 mb-0" style="font-weight: 600; letter-spacing: 0.08em; color: #343a40;">Contact info
-                    </h5>
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                  </div>
-                  <div class="mb-5">
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:140px; display:inline-block; text-align:right; margin-right:12px;">E-mail</span>
-                      <a href="mailto:fcorcione02@gmail.com" class="text-dark"
-                        style="text-decoration:none;">fcorcione02@gmail.com</a></p>
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:140px; display:inline-block; text-align:right; margin-right:12px;">Institutional
-                        E-mail</span> <a href="mailto:f.corcione5@studenti.unisa.it" class="text-dark"
-                        style="text-decoration:none;">f.corcione5@studenti.unisa.it</a></p>
-                  </div>
-
-                  <!-- Research Interests -->
-                  <div class="d-flex align-items-center mb-4">
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                    <h5 class="px-3 mb-0" style="font-weight: 600; letter-spacing: 0.08em; color: #343a40;">Research
-                      Interests</h5>
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                  </div>
-                  <div class="mb-5">
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:260px; display:inline-block; text-align:right; margin-right:12px;">AI & LLM Integration:</span>
-                      <span class="lang-it">Emotion prompts, qualità e usabilità tecnica</span>
-                      <span class="lang-en">Emotion prompts, quality, and technical usability</span>
-                    </p>
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:260px; display:inline-block; text-align:right; margin-right:12px;">RAG & Knowledge Management:</span>
-                      <span class="lang-it">Embeddings multimodali e vector database</span>
-                      <span class="lang-en">Multimodal embeddings and vector databases</span>
-                    </p>
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:260px; display:inline-block; text-align:right; margin-right:12px;">Software Quality & Dependability:</span>
-                      <span class="lang-it">Verifica formale, testing avanzato e CI/CD</span>
-                      <span class="lang-en">Formal verification, advanced testing, and CI/CD</span>
-                    </p>
-                    <p class="mb-1"><span class="text-muted"
-                        style="min-width:260px; display:inline-block; text-align:right; margin-right:12px;">Workflow Automation:</span>
-                      <span class="lang-it">Orchestrazione di agenti AI e processi aziendali</span>
-                      <span class="lang-en">AI agent orchestration and business processes</span>
-                    </p>
-                  </div>
-
-                  <!-- Hobbies -->
-                  <div class="d-flex align-items-center mb-4">
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                    <h5 class="px-3 mb-0" style="font-weight: 600; letter-spacing: 0.08em; color: #343a40;">Hobbies
-                      &amp; Interests</h5>
-                    <hr class="flex-grow-1" style="border-color: #dee2e6;">
-                  </div>
-                  <div class="d-flex flex-wrap justify-content-center" style="gap: 18px;">
-                    <div class="text-center" style="cursor: help;">
-                      <span class="lang-it" title="Videogiochi">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#e8f0fe; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#4361ee;">
-                          <i class="fas fa-gamepad"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Videogiochi</small>
-                      </span>
-                      <span class="lang-en" title="Video Games">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#e8f0fe; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#4361ee;">
-                          <i class="fas fa-gamepad"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Video Games</small>
-                      </span>
-                    </div>
-                    <div class="text-center" style="cursor: help;">
-                      <span class="lang-it" title="Musica">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#fce4ec; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#e91e63;">
-                          <i class="fas fa-headphones"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Musica</small>
-                      </span>
-                      <span class="lang-en" title="Music">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#fce4ec; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#e91e63;">
-                          <i class="fas fa-headphones"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Music</small>
-                      </span>
-                    </div>
-                    <div class="text-center" style="cursor: help;">
-                      <span class="lang-it" title="Viaggiare">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#fff3e0; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#f57c00;">
-                          <i class="fas fa-plane-departure"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Viaggiare</small>
-                      </span>
-                      <span class="lang-en" title="Traveling">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#fff3e0; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#f57c00;">
-                          <i class="fas fa-plane-departure"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Traveling</small>
-                      </span>
-                    </div>
-                    <div class="text-center" style="cursor: help;">
-                      <span class="lang-it" title="Animali">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#e8f5e9; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#43a047;">
-                          <i class="fas fa-paw"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Animali</small>
-                      </span>
-                      <span class="lang-en" title="Animals">
-                        <div style="width:56px; height:56px; border-radius:50%; background:#e8f5e9; display:flex; align-items:center; justify-content:center; font-size:1.4rem; color:#43a047;">
-                          <i class="fas fa-paw"></i>
-                        </div>
-                        <small class="text-muted d-block mt-1" style="font-size:0.68rem;">Animals</small>
-                      </span>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-            </div>
+          <ul class="tags" aria-label="Stack">
+            <li>Angular</li>
+            <li>Spring Boot</li>
+            <li>Ionic</li>
+            <li>AR / 3D</li>
+            <li>n8n</li>
+            <li>OpenAI API</li>
+          </ul>
+        </article>
+      </section>
+      <section class="section projects-section" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <h2>
+              <span data-en="Projects">Progetti</span>
+            </h2>
+            <p>
+              <span data-en="A selection of university, personal and research projects.">Una selezione di progetti universitari, personali e di ricerca.</span>
+            </p>
           </div>
-        </div>
-      </div>
-
-      <!-- ./experience-panel-->
-      <div class="tab-pane fade show" id="experience" role="tabpanel">
-        <div class="row justify-content-lg-center">
-          <div class="col-lg">
-            <!-- Timeline -->
-            <div class="timeline-container">
-              <div class="timeline-block timeline-block-right">
-                <div class="marker bg-primary"></div>
-                <div class="timeline-content shadow-sm"
-                  style="border-radius: 12px; padding: 1.5rem; border-left: 4px solid #007bff;">
-                  <h3 class="timeline-h3 text-primary">
-                    <span class="lang-it">Tirocinio &mdash; Full-Stack &amp; AI Workflow Developer</span>
-                    <span class="lang-en">Internship &mdash; Full-Stack &amp; AI Workflow Developer</span>
-                  </h3>
-                  <p class="text-muted small mb-3"><i class="far fa-calendar-alt"></i>
-                    <span class="lang-it">16 Marzo 2026 &ndash; in corso</span>
-                    <span class="lang-en">March 16, 2026 &ndash; ongoing</span>
-                  </p>
-                  <p class="timeline-p text-justify mb-3">
-                    <span class="lang-it">Sviluppo di applicazioni web e mobile partecipando a molteplici progetti aziendali. Sul fronte web, ho lavorato prevalentemente allo sviluppo frontend in Angular con backend Spring Boot, realizzando interfacce per la visualizzazione interattiva di modelli 3D tramite Model Viewer. In ambito mobile, ho sviluppato un'applicazione cross-platform per iOS e Android basata su Ionic, integrando strumenti quali Google Viewer e Apple Quick Look per la visualizzazione dinamica in 3D e Realtà Aumentata (AR); ho inoltre realizzato un prototipo nativo iOS in Swift dedicato all'AR. Sul lato automazione e AI, ho progettato workflow su n8n che sfruttano le API di OpenAI per la generazione di immagini tramite IA generativa a partire dai design in produzione, automatizzando l'ispirazione e l'ideazione di nuove stampe.</span>
-                    <span class="lang-en">Contributed to multiple corporate projects by developing web and mobile applications. On the web side, focused primarily on frontend development using Angular with a Spring Boot backend, creating interactive user interfaces for 3D model visualization using Model Viewer. On the mobile side, developed a cross-platform iOS and Android application with Ionic, integrating Google Viewer and Apple Quick Look for dynamic 3D and Augmented Reality (AR) visualizations; additionally, implemented a native iOS prototype in Swift for AR rendering. On the AI and automation side, designed n8n workflows utilizing OpenAI APIs to generate images from production designs, streamlining creative inspiration and the ideation process for new prints.</span>
-                  </p>
-                  <div class="mb-0">
-                    <span class="badge badge-light shadow-sm skill-badge text-danger"><i class="fab fa-angular"></i> Angular</span>
-                    <span class="badge badge-light shadow-sm skill-badge text-success">Spring Boot</span>
-                    <span class="badge badge-light shadow-sm skill-badge text-info"><i class="fas fa-mobile-alt"></i> Ionic</span>
-                    <span class="badge badge-light shadow-sm skill-badge text-primary">AR / 3D (Quick Look)</span>
-                    <span class="badge badge-light shadow-sm skill-badge text-warning">n8n &amp; OpenAI</span>
-                    <span class="badge badge-light shadow-sm skill-badge text-dark"><i class="fab fa-swift"></i> Swift</span>
-                  </div>
-                </div>
-              </div>
+          <article class="thesis-card">
+            <div class="thesis-copy">
+              <p class="eyebrow">
+                <span data-en="Master’s thesis · December 2026">Tesi magistrale · Dicembre 2026</span>
+              </p>
+              <h3>Code Reviews as a Source for Skill Generation</h3>
+              <p>
+                <span data-en="A pipeline for extracting, organizing and transforming Home Assistant code review feedback into a reusable skill for coding agents. I evaluated instruction fidelity to reviews, consistency with documentation and the effect of using the skill.">Pipeline per estrarre, organizzare e trasformare indicazioni di code review di Home Assistant in una skill riusabile per agenti di programmazione. Ho valutato la fedeltà delle istruzioni alle review, la loro compatibilità con la documentazione e l’effetto dell’utilizzo della skill.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>Python</li>
+                <li>AI Agents</li>
+                <li>Code Review</li>
+                <li>Software Engineering</li>
+                <li>Empirical Evaluation</li>
+              </ul>
+              <p class="quiet">
+                <span data-en="Repository not yet published">Repository non ancora pubblicato</span>
+              </p>
             </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- ./education-panel-->
-      <div class="tab-pane fade show" id="education" role="tabpanel">
-        <div class="row justify-content-lg-center">
-          <div class="col-lg">
-            <!-- Timeline -->
-            <div class="timeline-container">
-              <div class="timeline-block timeline-block-right">
-                <div class="marker bg-primary"></div>
-                <div class="timeline-content shadow-sm"
-                  style="border-radius: 12px; padding: 1.5rem; border-left: 4px solid #007bff;">
-                  <h3 class="timeline-h3 text-primary">
-                    <span class="lang-it">Laurea Magistrale in Software Engineering (LM-18)</span>
-                    <span class="lang-en">Master's Degree in Software Engineering (LM-18)</span>
-                  </h3>
-                  <span class="timeline-span font-weight-bold">
-                    <span class="lang-it">Università degli Studi di Salerno</span>
-                    <span class="lang-en">University of Salerno</span>
-                  </span>
-                  <p class="text-muted small mb-3"><i class="far fa-calendar-alt"></i>
-                    <span class="lang-it">10/2024 &ndash; in corso</span>
-                    <span class="lang-en">10/2024 &ndash; ongoing</span>
-                  </p>
-                  <p class="timeline-p text-justify mb-0">
-                    <span class="lang-it"><strong>Media:</strong> 29.6 &nbsp;|&nbsp; <strong>CFU:</strong> 69/120</span>
-                    <span class="lang-en"><strong>GPA:</strong> 29.6/30 &nbsp;|&nbsp; <strong>Credits:</strong> 69/120</span>
-                  </p>
-                </div>
-              </div>
-
-              <div class="timeline-block timeline-block-left">
-                <div class="timeline-content shadow-sm"
-                  style="border-radius: 12px; padding: 1.5rem; border-right: 4px solid #28a745;">
-                  <h3 class="timeline-h3 text-success">
-                    <span class="lang-it">Laurea Triennale in Informatica</span>
-                    <span class="lang-en">Bachelor's Degree in Computer Science</span>
-                  </h3>
-                  <span class="timeline-span font-weight-bold">
-                    <span class="lang-it">Università degli Studi di Salerno</span>
-                    <span class="lang-en">University of Salerno</span>
-                  </span>
-                  <p class="text-muted small mb-3"><i class="far fa-calendar-alt"></i> 09/2021 &ndash; 10/2024</p>
-                  <p class="timeline-p text-justify mb-2">
-                    <strong class="lang-it">Voto:</strong>
-                    <strong class="lang-en">Grade:</strong>
-                    <span class="badge badge-success px-2 py-1" style="font-size: 0.9em;">
-                      <span class="lang-it">110/110 e lode</span>
-                      <span class="lang-en">110/110 cum laude</span>
-                      <i class="fas fa-star text-warning"></i>
-                    </span>
-                  </p>
-                  <p class="timeline-p text-justify mb-0" style="font-size: 0.9em;">
-                    <span class="lang-it">
-                      <strong>Tesi:</strong> <em>"Emotion Prompts: Analisi degli effetti sulle risposte di LLM rispetto a
-                        risposte umane"</em><br>
-                      Studio sull'impatto degli emotion prompts sulle risposte di ChatGPT-4 su domande tecniche di Stack
-                      Overflow. Metriche: BLEU, ROUGE, BERTScore, sentiment analysis e code review. Risultato: gli emotion
-                      prompts avvicinano le risposte al tono umano (84% dei casi), ma le risposte di esperti restano
-                      superiori tecnicamente (60% dei casi).<br>
-                      <strong>Relatore:</strong> Prof. Fabio Palomba
-                    </span>
-                    <span class="lang-en">
-                      <strong>Thesis:</strong> <em>"Emotion Prompts: Analysis of the effects on LLM responses compared to
-                        human responses"</em><br>
-                      Study on the impact of emotion prompts on ChatGPT-4 responses to technical questions from Stack
-                      Overflow. Metrics: BLEU, ROUGE, BERTScore, sentiment analysis, and code review. Result: emotion
-                      prompts bring responses closer to human tone (84% of cases), but expert human responses remain
-                      technically superior (60% of cases).<br>
-                      <strong>Advisor:</strong> Prof. Fabio Palomba
-                    </span>
-                  </p>
-                </div>
-                <div class="marker bg-success"></div>
-              </div>
-
-              <div class="timeline-block timeline-block-right">
-                <div class="marker bg-secondary"></div>
-                <div class="timeline-content shadow-sm"
-                  style="border-radius: 12px; padding: 1.5rem; border-left: 4px solid #6c757d;">
-                  <h3 class="timeline-h3 text-secondary">
-                    <span class="lang-it">Diploma in Informatica</span>
-                    <span class="lang-en">High School Diploma in Computer Science</span>
-                  </h3>
-                  <span class="timeline-span font-weight-bold">I.T.I.S. "Ettore Majorana", Somma Vesuviana</span>
-                  <p class="text-muted small mb-3"><i class="far fa-calendar-alt"></i> 09/2016 &ndash; 07/2021</p>
-                  <p class="timeline-p text-justify mb-0">
-                    <strong class="lang-it">Voto:</strong>
-                    <strong class="lang-en">Grade:</strong>
-                    99/100
-                  </p>
-                </div>
-              </div>
-            </div>
-            <!-- ./timeline -->
-          </div>
-        </div>
-      </div>
-
-      <!-- ./projects-panel-->
-      <div class="tab-pane fade show" id="projects" role="tabpanel">
-        <div class="row justify-content-lg-center">
-
-          <!-- Project: SINTONIA (Featured) -->
-          <div class="col-lg-10 pb-4">
-            <div class="card border-warning shadow project-card h-100 featured-card" style="border-width: 2px;">
-              <div class="card-body d-flex flex-column">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h4 class="card-title text-warning m-0"><strong><i class="fas fa-brain"></i>
-                    <span class="lang-it">SINTONIA &mdash; Triage Salute Mentale</span>
-                    <span class="lang-en">SINTONIA &mdash; Mental Health Triage</span>
-                  </strong></h4>
-                  <div>
-                    <span class="badge badge-warning text-dark shadow-sm mr-2"><i class="fas fa-star"></i>
-                      Featured</span>
-                    <span class="badge badge-dark">10/2025 - 12/2025</span>
-                  </div>
-                </div>
-                <h6 class="text-muted mb-3"><i class="fas fa-user-tie"></i>
-                  <span class="lang-it">Ruolo: <strong>Co-Project Manager</strong></span>
-                  <span class="lang-en">Role: <strong>Co-Project Manager</strong></span>
-                </h6>
-                <p class="card-text flex-grow-1">
-                  <span class="lang-it">Sistema integrato per il <strong>triage dinamico</strong> e il monitoraggio predittivo della salute mentale pubblica in Campania (team C09, UniSa). Trasforma il paradigma da reattivo a predittivo: la priorità del paziente si aggiorna in tempo reale tramite questionari clinici standardizzati (PHQ-9, GAD-7, WHO-5, PC-PTSD-5) e un <strong>algoritmo a decadimento esponenziale</strong> che assegna peso maggiore agli eventi recenti, garantendo un minimo storico del 20%. Include: dashboard per psicologi con alert automatici al superamento di soglie critiche, <strong>report clinici generati da AI</strong>, sistema di gamification per i pazienti, forum anonimo e coda prioritaria dinamica su 4 fasce di urgenza. Sviluppato in team di 13 persone con ruolo di <strong>Co-Project Manager</strong>, seguendo metodologia Agile.</span>
-                  <span class="lang-en">Integrated system for <strong>dynamic triage</strong> and predictive monitoring of public mental health in Campania (team C09, UniSa). It shifts the paradigm from reactive to predictive: patient priority updates in real-time through standardized clinical questionnaires (PHQ-9, GAD-7, WHO-5, PC-PTSD-5) and an <strong>exponential decay algorithm</strong> that assigns greater weight to recent events, ensuring a historical minimum of 20%. Includes: psychologist dashboard with automatic alerts when critical thresholds are exceeded, <strong>AI-generated clinical reports</strong>, a gamification system for patients, an anonymous forum, and a dynamic priority queue across 4 urgency tiers. Developed in a team of 13 people as a <strong>Co-Project Manager</strong>, using Agile methodology.</span>
-                </p>
-                <div class="mb-3">
-                  <span class="badge badge-light shadow-sm skill-badge text-info"><i class="fab fa-react"></i>
-                    React</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-primary">TypeScript</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-danger">NestJS</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-success"><i class="fab fa-node-js"></i>
-                    Node.js</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-info"><i class="fas fa-database"></i>
-                    PostgreSQL</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-secondary">Drizzle ORM</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-primary"><i class="fab fa-docker"></i>
-                    Docker</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-success"><i class="fas fa-robot"></i> AI
-                    Integration</span>
-                </div>
-                <div class="text-right mt-auto">
-                  <a href="https://github.com/fra-02/SINTONIA" target="_blank" class="btn btn-sm btn-dark"><i
-                      class="fab fa-github"></i> GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-100"></div>
-
-          <!-- Project 6 -->
-          <div class="col-lg-10 pb-4">
-            <div class="card border-danger shadow project-card h-100 featured-card" style="border-width: 2px;">
-              <div class="card-body d-flex flex-column">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h4 class="card-title text-danger m-0"><strong><i class="fas fa-shopping-cart"></i> VaporantSD &mdash;
-                      E-commerce &amp; Software Dependability</strong></h4>
-                  <div>
-                    <span class="badge badge-warning text-dark shadow-sm mr-2"><i class="fas fa-star"></i>
-                      Featured</span>
-                    <span class="badge badge-danger">04/2023 &ndash; 07/2023</span>
-                  </div>
-                </div>
-                <p class="card-text flex-grow-1 mt-2">
-                  <span class="lang-it">Progetto universitario in due fasi sviluppato per i corsi di <strong>Ingegneria del Software</strong> e <strong>Software Dependability</strong>. Vaporant è un'applicazione Java-based per e-commerce (catalogo, carrello, ordini, ruoli utente/admin). Nella seconda fase, il sistema è stato sottoposto a una campagna di <strong>hardening e refactoring</strong> orientata alla dependability, includendo: verifica formale con <strong>JML + OpenJML</strong> (invarianti, pre/postcondizioni), remediation di vulnerabilità con <strong>SonarQube, Snyk e GitGuardian</strong>, test multi-layer con <strong>JUnit 5, Mockito e MockMvc</strong>, code coverage con <strong>JaCoCo</strong>, mutation testing con <strong>PiTest</strong>, microbenchmarking con <strong>JMH</strong>, containerizzazione Docker e pipeline <strong>CI/CD DevSecOps</strong> su GitHub Actions con quality e security gate automatici.</span>
-                  <span class="lang-en">Two-phase university project developed for <strong>Software Engineering</strong> and <strong>Software Dependability</strong> courses. Vaporant is a Java-based e-commerce application (catalog, shopping cart, orders, user/admin roles). In the second phase, the system underwent a dependability-oriented <strong>hardening and refactoring</strong> campaign, including: formal verification with <strong>JML + OpenJML</strong> (invariants, pre/postconditions), vulnerability remediation using <strong>SonarQube, Snyk, and GitGuardian</strong>, multi-layer testing with <strong>JUnit 5, Mockito, and MockMvc</strong>, code coverage with <strong>JaCoCo</strong>, mutation testing with <strong>PiTest</strong>, microbenchmarking with <strong>JMH</strong>, Docker containerization, and a DevSecOps <strong>CI/CD pipeline</strong> on GitHub Actions with automatic quality and security gates.</span>
-                </p>
-                <div class="mb-3 d-flex flex-wrap" style="gap: 5px;">
-                  <span class="badge badge-light shadow-sm skill-badge text-danger"><i class="fab fa-java"></i>
-                    Java</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-primary">JML</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-success">JUnit 5</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-primary"><i class="fab fa-docker"></i>
-                    Docker</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-info">SonarQube</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-dark"><i class="fab fa-github"></i> GitHub
-                    Actions</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-danger">PiTest</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-secondary">JMH</span>
-                </div>
-                <div class="text-right mt-auto">
-                  <a href="https://github.com/fra-02/VaporantSD" class="btn btn-sm btn-outline-dark"
-                    title="Link repository"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-100"></div>
-
-          <!-- Project 2 -->
-          <div class="col-lg-10 pb-4">
-            <div class="card border-secondary shadow project-card h-100 featured-card" style="border-width: 2px;">
-              <div class="card-body d-flex flex-column">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h4 class="card-title text-secondary m-0"><strong><i class="fas fa-terminal"></i> Toy3
-                      Compiler</strong></h4>
-                  <div>
-                    <span class="badge badge-warning text-dark shadow-sm mr-2"><i class="fas fa-star"></i>
-                      Featured</span>
-                    <span class="badge badge-secondary">12/2024 &ndash; 02/2025</span>
-                  </div>
-                </div>
-                <p class="card-text flex-grow-1 mt-2">
-                  <span class="lang-it">Progetto universitario di un <strong>compilatore completo</strong> per il linguaggio Toy3, sviluppato interamente in Java. Il compilatore traduce codice sorgente Toy3 in <strong>linguaggio C</strong> come target intermedio, implementando tutte le fasi della compilazione: analisi lessicale con <strong>JFlex</strong>, parsing bottom-up con <strong>JavaCup</strong>, costruzione dell'<strong>AST (Abstract Syntax Tree)</strong>, Visitor Pattern per scoping e type checking semantico, e generazione automatica di codice C. Supporta dichiarazioni di variabili e funzioni, operazioni aritmetiche/logiche, strutture di controllo (if-then-else, while) e operazioni di I/O.</span>
-                  <span class="lang-en">University project of a <strong>complete compiler</strong> for the Toy3 language, developed entirely in Java. The compiler translates Toy3 source code into <strong>C</strong> as an intermediate target, implementing all compilation phases: lexical analysis with <strong>JFlex</strong>, bottom-up parsing with <strong>JavaCup</strong>, <strong>AST (Abstract Syntax Tree)</strong> construction, Visitor Pattern for scoping and semantic type checking, and automatic C code generation. It supports variable and function declarations, arithmetic/logical operations, control structures (if-then-else, while), and I/O operations.</span>
-                </p>
-                <div class="mb-3">
-                  <span class="badge badge-light shadow-sm skill-badge text-danger"><i class="fab fa-java"></i>
-                    Java</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-secondary"><i class="fas fa-code"></i>
-                    JFlex</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-secondary"><i class="fas fa-code"></i>
-                    JavaCup</span>
-                </div>
-                <div class="text-right mt-auto">
-                  <a href="https://github.com/fra-02/toy3-compiler" class="btn btn-sm btn-outline-dark"
-                    title="Link repository"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-100"></div>
-
-          <div class="col-lg-10">
-            <hr class="my-4">
-          </div>
-          <div class="w-100"></div>
-
-          <!-- Project 3 -->
-          <div class="col-lg-10 pb-4">
-            <div class="card border-info shadow-sm project-card h-100">
-              <div class="card-body d-flex flex-column">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h4 class="card-title text-info m-0"><i class="fas fa-brain"></i>
-                    <span class="lang-it">Tesi &mdash; Emotion Prompts su LLM</span>
-                    <span class="lang-en">Thesis &mdash; Emotion Prompts on LLMs</span>
-                  </h4>
-                  <span class="badge badge-info text-white">09/2024 &ndash; 10/2024</span>
-                </div>
-                <p class="card-text flex-grow-1">
-                  <span class="lang-it">Ricerca sull'effetto degli <strong>emotion prompts</strong> sulla qualità delle risposte di ChatGPT-4 su 25 domande tecniche di Stack Overflow. Tre tipologie di prompt (neutrale + 2 emotivi) valutate con <strong>BLEU, ROUGE, BERTScore</strong>, sentiment analysis e code review. Risultato chiave: gli emotion prompts rendono le risposte più simili a quelle umane nell'84% dei casi, ma le risposte umane restano superiori tecnicamente nel 60% dei casi.</span>
-                  <span class="lang-en">Research on the effect of <strong>emotion prompts</strong> on ChatGPT-4 answer quality across 25 technical Stack Overflow questions. Three types of prompts (neutral + 2 emotional) were evaluated using <strong>BLEU, ROUGE, BERTScore</strong>, sentiment analysis, and code reviews. Key result: emotion prompts make responses closer to the human tone in 84% of cases, but expert human responses remain technically superior in 60% of cases.</span>
-                </p>
-                <div class="mb-3">
-                  <span class="badge badge-light shadow-sm skill-badge text-primary"><i class="fab fa-python"></i>
-                    Python</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-info"><i class="fas fa-language"></i>
-                    NLP</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-success"><i class="fas fa-robot"></i>
-                    ChatGPT-4</span>
-                </div>
-                <div class="text-right mt-auto">
-                  <a href="https://github.com/fra-02/emotion-prompts-thesis" class="btn btn-sm btn-outline-dark"
-                    title="Link repository"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-100"></div>
-
-          <!-- Project 4 -->
-          <div class="col-lg-10 pb-4">
-            <div class="card border-info shadow-sm project-card h-100">
-              <div class="card-body d-flex flex-column">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h4 class="card-title text-info m-0"><i class="fas fa-robot"></i> GoEmotion DeBERTa &mdash; MLOps</h4>
-                  <span class="badge badge-info text-white">05/2025</span>
-                </div>
-                <p class="card-text flex-grow-1">
-                  <span class="lang-it">Esperimento MLOps completo: training, deployment e monitoraggio di un modello DeBERTa per emotion recognition.</span>
-                  <span class="lang-en">Complete MLOps experiment: training, deployment, and monitoring of a DeBERTa model for emotion recognition.</span>
-                </p>
-                <div class="mb-3">
-                  <span class="badge badge-light shadow-sm skill-badge text-primary"><i class="fab fa-python"></i>
-                    Python</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-warning"><i class="fas fa-smile-beam"></i>
-                    HuggingFace</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-info"><i class="fas fa-cogs"></i> MLOps
-                    tools</span>
-                </div>
-                <div class="text-right mt-auto">
-                  <a href="https://github.com/fra-02/goemotions-deberta" class="btn btn-sm btn-outline-dark"
-                    title="Link repository"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-100"></div>
-
-          <!-- Project 5 -->
-          <div class="col-lg-10 pb-4">
-            <div class="card border-primary shadow-sm project-card h-100">
-              <div class="card-body d-flex flex-column">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h4 class="card-title text-primary m-0"><i class="fas fa-mobile-alt"></i>
-                    <span class="lang-it">Restart &mdash; App per reinserimento sociale</span>
-                    <span class="lang-en">Restart &mdash; Mobile app for social reintegration</span>
-                  </h4>
-                  <span class="badge badge-primary text-white">09/2023 &ndash; 12/2023</span>
-                </div>
-                <p class="card-text flex-grow-1">
-                  <span class="lang-it">App mobile per il reinserimento sociale degli ex detenuti, sviluppata nell'ambito del corso di Gestione dei Progetti Software (UniSa) in risposta a un'iniziativa del Ministero della Giustizia sulla responsabilità sociale d'impresa. La piattaforma offre accesso a corsi di formazione online, offerte di lavoro con matching basato su un modulo AI (FIA), alloggi temporanei, supporto psicologico e un calendario di eventi comunitari. Gli utenti guadagnano punti completando corsi, utilizzabili come segnale di competenza verso i datori di lavoro. Sviluppata in team seguendo metodologia Scrum, con ruolo attivo nella specifica dei requisiti e nell'architettura software.</span>
-                  <span class="lang-en">Mobile app for the social reintegration of former inmates, developed as part of the Software Project Management course (UniSa) in response to a Ministry of Justice social corporate responsibility initiative. The platform offers access to online training courses, job offers matched through an AI module (FIA), temporary housing, psychological support, and a community events calendar. Users earn points by completing courses, which can be used to signal competence to employers. Developed in a team following Scrum methodology, with an active role in requirements specification and software architecture.</span>
-                </p>
-                <div class="mb-3">
-                  <span class="badge badge-light shadow-sm skill-badge text-info"><i class="fas fa-mobile"></i>
-                    Flutter/Dart</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-primary"><i class="fas fa-brain"></i> AI
-                    module</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-success"><i class="fas fa-users"></i>
-                    Scrum</span>
-                </div>
-                <div class="text-right mt-auto">
-                  <a href="https://github.com/fra-02/ReStart" class="btn btn-sm btn-outline-dark"
-                    title="Link repository"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-100"></div>
-
-          <!-- Project 1: Tool di Gestione Candidature (Featured) -->
-          <div class="col-lg-10 pb-4">
-            <div class="card border-primary shadow-sm project-card h-100">
-              <div class="card-body d-flex flex-column">
-                <div class="d-flex justify-content-between align-items-start mb-2">
-                  <h4 class="card-title text-primary m-0"><i class="fas fa-users-cog"></i>
-                    <span class="lang-it">Tool di Gestione Candidature</span>
-                    <span class="lang-en">Job Application Management Tool</span>
-                  </h4>
-                  <span class="badge badge-primary text-white">07/2025</span>
-                </div>
-                <p class="card-text flex-grow-1">
-                  <span class="lang-it">Progetto personale sviluppato principalmente per <strong>esplorare React</strong> e consolidare le competenze full-stack. L'applicazione gestisce le candidature lavorative ricevute tramite bot WhatsApp, offrendo agli operatori HR un'interfaccia web moderna per visualizzare, valutare e gestire i candidati. Backend TypeScript con Express.js, autenticazione JWT e API Key, ORM Prisma su MariaDB. Frontend React + Vite con Tailwind CSS, React Router e Context API + useReducer per la gestione dello stato. Ambiente completamente containerizzato con Docker Compose.</span>
-                  <span class="lang-en">Personal project developed mainly to <strong>explore React</strong> and consolidate full-stack skills. The application manages job applications received via a WhatsApp bot, providing HR operators with a modern web interface to view, evaluate, and manage candidates. TypeScript backend with Express.js, JWT and API Key authentication, Prisma ORM on MariaDB. React + Vite frontend with Tailwind CSS, React Router, and Context API + useReducer for state management. Fully containerized environment with Docker Compose.</span>
-                </p>
-                <div class="mb-3">
-                  <span class="badge badge-light shadow-sm skill-badge text-primary"><i class="fab fa-react"></i>
-                    React</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-info"><i class="fab fa-css3-alt"></i>
-                    Tailwind CSS</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-success"><i class="fab fa-node-js"></i>
-                    Node.js</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-primary"><i class="fab fa-docker"></i>
-                    Docker</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-secondary"><i class="fas fa-database"></i>
-                    MariaDB</span>
-                  <span class="badge badge-light shadow-sm skill-badge text-warning"><i class="fas fa-key"></i>
-                    JWT</span>
-                </div>
-                <div class="text-right mt-auto">
-                  <a href="https://github.com/fra-02/progetto-candidature" class="btn btn-sm btn-outline-dark"
-                    title="Link repository"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="w-100"></div>
-
-
-        </div>
-      </div>
-
-      <!-- ./skills-panel-->
-      <div class="tab-pane fade show" id="skills" role="tabpanel">
-        <div class="row justify-content-lg-center">
-
-          <!-- Skills -->
-          <div class="col-lg-10 pb-4 mb-4 border-bottom">
-            <h3 class="mb-4 text-dark"><i class="fas fa-laptop-code text-primary"></i> Technical Skills</h3>
-
-            <div class="card border-0 shadow-sm mb-4" style="border-radius: 12px; background-color: #f8f9fa;">
-              <div class="card-body">
-                <h5 class="text-primary mb-3"><i class="fas fa-code"></i> Languages</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge badge-primary shadow-sm skill-badge"><i class="fab fa-java"></i> Java</span>
-                  <span class="badge badge-primary shadow-sm skill-badge"><i class="fab fa-python"></i> Python</span>
-                  <span class="badge badge-primary shadow-sm skill-badge"><i class="fab fa-js"></i>
-                    JavaScript/TypeScript</span>
-                  <span class="badge badge-primary shadow-sm skill-badge"><i class="fas fa-database"></i> SQL</span>
-                  <span class="badge badge-primary shadow-sm skill-badge">C/C++</span>
-                  <span class="badge badge-primary shadow-sm skill-badge">Dart</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="card border-0 shadow-sm mb-4" style="border-radius: 12px; background-color: #f8f9fa;">
-              <div class="card-body">
-                <h5 class="text-secondary mb-3"><i class="fas fa-layer-group"></i> Frameworks &amp; Libraries</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge badge-secondary shadow-sm skill-badge"><i class="fab fa-react"></i> React</span>
-                  <span class="badge badge-secondary shadow-sm skill-badge"><i class="fab fa-node"></i>
-                    Node.js/Express</span>
-                  <span class="badge badge-secondary shadow-sm skill-badge">Flutter</span>
-                  <span class="badge badge-secondary shadow-sm skill-badge">Tailwind CSS</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="card border-0 shadow-sm mb-4" style="border-radius: 12px; background-color: #f8f9fa;">
-              <div class="card-body">
-                <h5 class="text-info mb-3"><i class="fas fa-cogs"></i> Tools &amp; Platforms</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge badge-dark shadow-sm skill-badge"><i class="fab fa-docker"></i> Docker</span>
-                  <span class="badge badge-dark shadow-sm skill-badge"><i class="fab fa-git-alt"></i> Git/GitHub</span>
-                  <span class="badge badge-dark shadow-sm skill-badge">n8n</span>
-                  <span class="badge badge-dark shadow-sm skill-badge">HuggingFace</span>
-                  <span class="badge badge-dark shadow-sm skill-badge">Prisma</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="card border-0 shadow-sm mb-4"
-              style="border-radius: 12px; background-color: #f8f9fa; border-left: 4px solid #28a745 !important;">
-              <div class="card-body">
-                <h5 class="text-success mb-3"><i class="fas fa-brain"></i> AI / ML</h5>
-                <div class="d-flex flex-wrap">
-                  <span class="badge badge-success shadow-sm skill-badge">LLM Integration</span>
-                  <span class="badge badge-success shadow-sm skill-badge">RAG Systems</span>
-                  <span class="badge badge-success shadow-sm skill-badge">Prompt Engineering</span>
-                  <span class="badge badge-success shadow-sm skill-badge">MLOps</span>
-                  <span class="badge badge-success shadow-sm skill-badge">Sentiment Analysis</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Languages -->
-          <div class="col-lg-10 pb-4 mb-5">
-            <h3 class="mb-4 text-dark"><i class="fas fa-globe text-info"></i> Languages</h3>
-            <ul class="list-group shadow-sm" style="border-radius: 12px;">
-              <li class="list-group-item d-flex justify-content-between align-items-center border-0 border-bottom"
-                style="padding: 1.25rem;">
-                <span style="font-size: 1.1em;">
-                  <strong>
-                    <span class="lang-it">Italiano</span>
-                    <span class="lang-en">Italian</span>
-                  </strong>
+            <div class="thesis-results">
+              <h4>
+                <span data-en="Empirical evaluation">Valutazione sperimentale</span>
+              </h4>
+              <div class="metric">
+                <strong>63</strong>
+                <span>
+                  <span data-en="instructions in the final skill">istruzioni nella skill finale</span>
                 </span>
-                <span class="badge badge-primary badge-pill px-3 py-2 shadow-sm">
-                  <span class="lang-it">Madrelingua</span>
-                  <span class="lang-en">Native Speaker</span>
+              </div>
+              <div class="metric">
+                <strong>48/63</strong>
+                <span>
+                  <span data-en="instructions with no fidelity defects">istruzioni senza difetti rispetto alle review</span>
                 </span>
-              </li>
-              <li class="list-group-item d-flex justify-content-between align-items-center border-0"
-                style="padding: 1.25rem;">
-                <span style="font-size: 1.1em;">
-                  <strong>
-                    <span class="lang-it">Inglese</span>
-                    <span class="lang-en">English</span>
-                  </strong>
+              </div>
+              <div class="metric">
+                <strong>20</strong>
+                <span>
+                  <span data-en="PRs evaluated with and without the skill (exploratory sample)">PR valutate con e senza skill (campione esplorativo)</span>
                 </span>
-                <span class="badge badge-info badge-pill px-3 py-2 shadow-sm text-white">B2</span>
-              </li>
+              </div>
+            </div>
+          </article>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-meta">
+                <span>
+                  <span data-en="Software dependability · Full-stack Developer">Software dependability · Full-stack Developer</span>
+                </span>
+                <span class="project-date">
+                  <span data-en="Dec 2025 – Mar 2026">Dic 2025 – Mar 2026</span>
+                </span>
+              </div>
+              <h3>Vaporant</h3>
+              <p>
+                <span data-en="Java e-commerce application hardened and refactored for dependability. I worked on formal verification, multi-layer testing, mutation testing and a DevSecOps pipeline for software quality and security.">E-commerce Java sottoposto a un processo di hardening e refactoring. Ho lavorato su verifica formale, testing multilivello, mutation testing e pipeline DevSecOps per la qualità e la sicurezza del software.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>Java</li>
+                <li>JUnit 5</li>
+                <li>JML</li>
+                <li>Mockito</li>
+                <li>PiTest</li>
+                <li>SonarQube</li>
+                <li>Docker</li>
+                <li>GitHub Actions</li>
+              </ul>
+              <div class="project-footer">
+                <a class="text-link" href="https://github.com/fra-02/VaporantSD" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-meta">
+                <span>
+                  <span data-en="Full-stack · Co-Project Manager">Full-stack · Co-Project Manager</span>
+                </span>
+                <span class="project-date">
+                  <span data-en="Oct – Dec 2025">Ott – Dic 2025</span>
+                </span>
+              </div>
+              <h3>SINTONIA</h3>
+              <p>
+                <span data-en="University project for dynamic mental health triage, developed by a team of 13. I served as Co-Project Manager, coordinating work through Agile/Scrum.">Progetto universitario per il triage dinamico della salute mentale, sviluppato da un team di 13 persone. Ho ricoperto il ruolo di Co-Project Manager, coordinando il lavoro con metodologia Agile/Scrum.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>NestJS</li>
+                <li>PostgreSQL</li>
+                <li>Docker</li>
+                <li>Scrum</li>
+              </ul>
+              <div class="project-footer">
+                <a class="text-link" href="https://github.com/fra-02/SINTONIA" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-meta">
+                <span>
+                  <span data-en="Compilers · Java Developer">Compilatori · Java Developer</span>
+                </span>
+                <span class="project-date">
+                  <span data-en="Dec 2024 – Feb 2025">Dic 2024 – Feb 2025</span>
+                </span>
+              </div>
+              <h3>Toy3 Compiler</h3>
+              <p>
+                <span data-en="Compiler from Toy3 to C. I designed and implemented the lexer, parser, AST, semantic analysis with the Visitor Pattern, and automatic C code generation.">Compilatore dal linguaggio Toy3 al C. Ho progettato e implementato lexer, parser, AST, analisi semantica con Visitor Pattern e generazione automatica del codice C.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>Java</li>
+                <li>JFlex</li>
+                <li>JavaCup</li>
+                <li>C</li>
+                <li>AST</li>
+              </ul>
+              <div class="project-footer">
+                <a class="text-link" href="https://github.com/fra-02/toy3-compiler" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-meta">
+                <span>
+                  <span data-en="Personal project · Full-stack">Progetto personale · Full-stack</span>
+                </span>
+                <span class="project-date">
+                  <span data-en="Jul 2025">Lug 2025</span>
+                </span>
+              </div>
+              <h3>
+                <span data-en="Job Application Management">Gestione candidature</span>
+              </h3>
+              <p>
+                <span data-en="Application for managing job applications received via a WhatsApp bot, with an HR dashboard, authentication, REST APIs and a containerized environment. Built to strengthen full-stack development skills.">Applicazione per gestire candidature ricevute tramite un bot WhatsApp, con dashboard HR, autenticazione, API REST e ambiente containerizzato. Progetto realizzato per consolidare le competenze full-stack.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>React</li>
+                <li>TypeScript</li>
+                <li>Express</li>
+                <li>Prisma</li>
+                <li>MariaDB</li>
+                <li>Docker</li>
+              </ul>
+              <div class="project-footer">
+                <a class="text-link" href="https://github.com/fra-02/progetto-candidature" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+          <h3 class="subheading">
+            <span data-en="Other projects">Altri progetti</span>
+          </h3>
+          <div class="other-projects">
+            <article class="project-card">
+              <div class="project-meta">
+                <span>
+                  <span data-en="Bachelor’s thesis · Empirical research">Tesi triennale · Ricerca sperimentale</span>
+                </span>
+                <span class="project-date">
+                  <span data-en="Oct 2024">Ott 2024</span>
+                </span>
+              </div>
+              <h3>Emotion Prompts in Large Language Models for Software Development</h3>
+              <p>
+                <span data-en="Study of emotion prompts’ impact on LLM responses to technical questions on Stack Overflow, assessed using BLEU, ROUGE, BERTScore, sentiment analysis and code review.">Studio sull’impatto degli emotion prompt sulle risposte degli LLM a domande tecniche di Stack Overflow, analizzate con BLEU, ROUGE, BERTScore, sentiment analysis e revisione del codice.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>Python</li>
+                <li>NLP</li>
+                <li>LLM</li>
+                <li>BERTScore</li>
+              </ul>
+              <div class="project-footer">
+                <span class="quiet">
+                  <span data-en="Repository not yet published">Repository non ancora pubblicato</span>
+                </span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-meta">
+                <span>
+                  <span data-en="Machine Learning · MLOps">Machine Learning · MLOps</span>
+                </span>
+                <span class="project-date">
+                  <span data-en="May 2025">Mag 2025</span>
+                </span>
+              </div>
+              <h3>GoEmotion DeBERTa</h3>
+              <p>
+                <span data-en="Training, deployment and monitoring experiment for a DeBERTa emotion recognition model.">Esperimento di training, deployment e monitoraggio di un modello DeBERTa per il riconoscimento delle emozioni.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>Python</li>
+                <li>Hugging Face</li>
+                <li>MLOps</li>
+              </ul>
+              <div class="project-footer">
+                <a class="text-link" href="https://github.com/fra-02/goemotions-deberta" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-meta">
+                <span>
+                  <span data-en="University project · Mobile development">Progetto universitario · Sviluppo mobile</span>
+                </span>
+                <span class="project-date">
+                  <span data-en="Sep – Dec 2023">Set – Dic 2023</span>
+                </span>
+              </div>
+              <h3>ReStart</h3>
+              <p>
+                <span data-en="Mobile application supporting social reintegration. I contributed to requirements specification and software architecture as part of a Scrum team.">Applicazione mobile per favorire il reinserimento sociale. Ho contribuito alla specifica dei requisiti e all’architettura software in un team Scrum.</span>
+              </p>
+              <ul class="tags" aria-label="Stack">
+                <li>Flutter</li>
+                <li>Dart</li>
+                <li>Scrum</li>
+              </ul>
+              <div class="project-footer">
+                <a class="text-link" href="https://github.com/fra-02/ReStart" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section container" id="skills">
+        <div class="section-head">
+          <h2>
+            <span data-en="Technical skills">Competenze tecniche</span>
+          </h2>
+          <p>
+            <span data-en="Technologies and methods applied across projects and academic work.">Tecnologie e metodologie applicate in progetti e attività formative.</span>
+          </p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group">
+            <h3>
+              <span data-en="Languages">Linguaggi</span>
+            </h3>
+            <ul class="tags" aria-label="Stack">
+              <li>Java</li>
+              <li>Python</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>SQL</li>
             </ul>
+          </article>
+          <article class="skill-group">
+            <h3>
+              <span data-en="Web &amp; mobile">Web e mobile</span>
+            </h3>
+            <ul class="tags" aria-label="Stack">
+              <li>Spring Boot</li>
+              <li>NestJS</li>
+              <li>Node.js</li>
+              <li>Angular</li>
+              <li>React</li>
+              <li>Ionic</li>
+              <li>Flutter</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>
+              <span data-en="Databases">Database</span>
+            </h3>
+            <ul class="tags" aria-label="Stack">
+              <li>PostgreSQL</li>
+              <li>Qdrant</li>
+              <li>MariaDB</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>
+              <span data-en="Testing &amp; quality">Testing e qualità</span>
+            </h3>
+            <ul class="tags" aria-label="Stack">
+              <li>JUnit 5</li>
+              <li>Mockito</li>
+              <li>MockMvc</li>
+              <li>PiTest</li>
+              <li>JML / OpenJML</li>
+              <li>SonarQube</li>
+              <li>Snyk</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>
+              <span data-en="DevOps">DevOps</span>
+            </h3>
+            <ul class="tags" aria-label="Stack">
+              <li>Git</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+              <li>CI/CD</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>
+              <span data-en="AI &amp; automation">AI e automazione</span>
+            </h3>
+            <ul class="tags" aria-label="Stack">
+              <li>OpenAI API</li>
+              <li>n8n</li>
+              <li>Hugging Face</li>
+              <li>NLP</li>
+              <li>MLOps</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>
+              <span data-en="Methodologies">Metodologie</span>
+            </h3>
+            <ul class="tags" aria-label="Stack">
+              <li>Agile / Scrum</li>
+              <li>Software Architecture</li>
+              <li>Requirements Analysis</li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <h3>
+              <span data-en="Languages">Lingue</span>
+            </h3>
+            <dl class="language-list">
+              <div>
+                <dt>
+                  <span data-en="Italian">Italiano</span>
+                </dt>
+                <dd>
+                  <span data-en="Native">Madrelingua</span>
+                </dd>
+              </div>
+              <div>
+                <dt>
+                  <span data-en="English">Inglese</span>
+                </dt>
+                <dd>B2</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </section>
+      <section class="section container" id="education">
+        <div class="section-head">
+          <h2>
+            <span data-en="Education">Formazione</span>
+          </h2>
+        </div>
+        <div class="education-grid">
+          <article class="education-card">
+            <div class="education-top">
+              <p class="date">
+                <span data-en="Sep 2024 – Dec 2026">Set 2024 – Dic 2026</span>
+              </p>
+              <span class="grade">
+                <span data-en="110/110 cum laude">110 e lode</span>
+              </span>
+            </div>
+            <h3>
+              <span data-en="M.Sc. in Computer Science (LM-18)">Laurea Magistrale in Informatica (LM-18)</span>
+            </h3>
+            <p class="institution">
+              <span data-en="University of Salerno">Università degli Studi di Salerno</span>
+            </p>
+            <p>
+              <span data-en="Software Engineering track">Curriculum Software Engineering</span>
+            </p>
+            <p class="thesis-title">
+              <strong>
+                <span data-en="Thesis">Tesi</span>:</strong> Code Reviews as a Source for Skill Generation</p>
+          </article>
+          <article class="education-card">
+            <div class="education-top">
+              <p class="date">
+                <span data-en="Sep 2021 – Oct 2024">Set 2021 – Ott 2024</span>
+              </p>
+              <span class="grade">
+                <span data-en="110/110 cum laude">110 e lode</span>
+              </span>
+            </div>
+            <h3>
+              <span data-en="B.Sc. in Computer Science (L-31)">Laurea Triennale in Informatica (L-31)</span>
+            </h3>
+            <p class="institution">
+              <span data-en="University of Salerno">Università degli Studi di Salerno</span>
+            </p>
+            <p class="thesis-title">
+              <strong>
+                <span data-en="Thesis">Tesi</span>:</strong> Emotion Prompts in Large Language Models for Software Development</p>
+          </article>
+        </div>
+        <div class="school">
+          <div>
+            <h3>
+              <span data-en="High School Diploma in Computer Science">Diploma in Informatica</span>
+            </h3>
+            <p>I.T.I.S. Ettore Majorana, Somma Vesuviana</p>
+          </div>
+          <div class="school-date">
+            <span>
+              <span data-en="Sep 2016 – Jul 2021">Set 2016 – Lug 2021</span>
+            </span>
+            <strong>99/100</strong>
           </div>
         </div>
+      </section>
+      <section class="section container contact-section" id="contact">
+        <div class="contact-card">
+          <div>
+            <h2>
+              <span data-en="Let’s connect.">Parliamone.</span>
+            </h2>
+            <p>
+              <span data-en="Open to junior software engineering opportunities, collaboration and new projects. Outside coding, I enjoy travel, video games and nature.">Aperto a opportunità junior nello sviluppo software, alla collaborazione e a nuovi progetti. Fuori dal codice mi appassionano viaggi, videogiochi e natura.</span>
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:fcorcione02@gmail.com">
+              <span data-en="Email me">Scrivimi</span> ↗</a>
+            <a class="button secondary" href="https://www.linkedin.com/in/francesco-corcione/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="contact-email" href="mailto:fcorcione02@gmail.com">fcorcione02@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Francesco Corcione</span>
+        <a href="#home">
+          <span data-en="Back to top">Torna in alto</span> ↑</a>
       </div>
-    </div>
-  </section>
-  <footer>
-    <div class="container text-center">
-      <p class="small">
-        <a href="https://github.com/imgios/minimalist" target="_blank">minimalist</a> built with 🖤 and <a
-          href="https://getbootstrap.com/" target="_blank">bootstrap</a>
-      </p>
-    </div>
-  </footer>
-
-  <!-- JavaScript -->
-  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
-    integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
-    crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
-    integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
-    crossorigin="anonymous"></script>
-  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
-    integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
-    crossorigin="anonymous"></script>
-
-  <script>
-    const toggleSwitch = document.querySelector('.theme-switch input[type="checkbox"]');
-    const themeLabel = document.querySelector('.theme-label');
-    const currentTheme = localStorage.getItem('theme');
-
-    if (currentTheme) {
-      document.documentElement.setAttribute('data-theme', currentTheme);
-      if (currentTheme === 'dark') {
-        toggleSwitch.checked = true;
-        document.body.classList.add('dark-mode');
-        if (themeLabel) themeLabel.textContent = 'Dark Mode';
-      }
-    }
-
-    function switchTheme(e) {
-      if (e.target.checked) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        document.body.classList.add('dark-mode');
-        localStorage.setItem('theme', 'dark');
-        if (themeLabel) themeLabel.textContent = 'Dark Mode';
-      }
-      else {
-        document.documentElement.setAttribute('data-theme', 'light');
-        document.body.classList.remove('dark-mode');
-        localStorage.setItem('theme', 'light');
-        if (themeLabel) themeLabel.textContent = 'Light Mode';
-      }
-    }
-
-    toggleSwitch.addEventListener('change', switchTheme, false);
-
-    // Language Switcher Logic
-    const langIt = document.querySelector('.lang-switch-option[data-lang="it"]');
-    const langEn = document.querySelector('.lang-switch-option[data-lang="en"]');
-    const currentLang = localStorage.getItem('lang') || 'it';
-
-    const metaDescriptions = {
-      it: "Portfolio di Francesco Corcione — Junior Developer e Laureando Magistrale in Software Engineering. Esperto in AI, RAG systems, LLM integration e sviluppo full-stack.",
-      en: "Francesco Corcione's Portfolio — Junior Developer and M.Sc. Student in Software Engineering. Expert in AI, RAG systems, LLM integration, and full-stack development."
-    };
-    const ogDescriptions = {
-      it: "Laureando Magistrale in Software Engineering @ UniSa. Appassionato di AI, LLM integration e full-stack development.",
-      en: "M.Sc. Student in Software Engineering @ UniSa. Passionate about AI, LLM integration, and full-stack development."
-    };
-
-    function setLanguage(lang) {
-      document.documentElement.setAttribute('lang', lang);
-      localStorage.setItem('lang', lang);
-
-      // Update active classes on switcher
-      if (lang === 'it') {
-        if (langIt) langIt.classList.add('active');
-        if (langEn) langEn.classList.remove('active');
-      } else {
-        if (langEn) langEn.classList.add('active');
-        if (langIt) langIt.classList.remove('active');
-      }
-
-      const metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc) metaDesc.setAttribute('content', metaDescriptions[lang]);
-
-      const ogDesc = document.querySelector('meta[property="og:description"]');
-      if (ogDesc) ogDesc.setAttribute('content', ogDescriptions[lang]);
-
-      const twitterDesc = document.querySelector('meta[name="twitter:description"]');
-      if (twitterDesc) twitterDesc.setAttribute('content', ogDescriptions[lang]);
-    }
-
-    // Set initial language
-    setLanguage(currentLang);
-
-    if (langIt) {
-      langIt.addEventListener('click', () => setLanguage('it'));
-    }
-    if (langEn) {
-      langEn.addEventListener('click', () => setLanguage('en'));
-    }
-  </script>
-</body>
-
+    </footer>
+  </body>
 </html>

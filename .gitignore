@@ -1,0 +1,12 @@
+# Local personal photo sources and editing previews
+/assets/images/foto_da_modificare.jpeg
+/assets/images/profile_preview.png
+/assets/images/profile_ai_preview.png
+/assets/images/profile_no_crown_preview.png
+/assets/images/profile_final_preview.png
+/ai_portrait_transfer.b64
+
+# Local tooling
+.DS_Store
+Thumbs.db
+node_modules/
